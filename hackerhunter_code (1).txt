@@ -1,0 +1,12 @@
+switch ,hub ,router
+
+osi model: 7 (TCP/IP:4 )
+
+routers: connect to other networks
+
+application layer: interact/ encryption data
+transport layer: sending data that is called segment
+network layer: ip USED. all data transmitted is called packets.
+data link layer: data is called frames.
+
+headers have info abt that headers
